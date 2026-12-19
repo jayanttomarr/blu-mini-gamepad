@@ -53,6 +53,6 @@ I initially had the X and Y directions mixed up. This happened because the joyst
 
 ## Project Photos
 ![Circuit diagram](circuit-diagram.png)
-![Controller](blu-mini-gamepad.png)
+![Controller](blu-mini-gamepad.jpeg)
 
 
